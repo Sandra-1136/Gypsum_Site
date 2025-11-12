@@ -1,0 +1,1542 @@
+/* --- BASE STYLES --- */
+body {
+  background: lch(96.59% 1.03 290.33) !important;
+}
+
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: #fdfdfd;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+h3 {
+  font-size: 34px;
+  text-align: center;
+  margin-bottom: 40px;
+  background: linear-gradient(90deg, #3B82F6, #9333EA);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-transform: uppercase;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: linear-gradient(90deg, #1E3A8A, #3B82F6, #60A5FA);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  z-index: 100;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  color: #FFD700;
+  font-weight: 700;
+}
+
+.menu {
+  display: flex;
+  gap: 25px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #FFD700;
+  transform: scale(1.1);
+}
+
+/* --- HERO --- */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding-top: 80px;
+}
+
+.hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(70%);
+  transition: opacity 1.5s ease-in-out;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  color: white;
+  max-width: 700px;
+  z-index: 1;
+  animation: fadeUp 1.5s ease;
+}
+
+.hero-content h2 {
+  font-size: 48px;
+  color: #FFD700;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 20px 0;
+}
+
+.hero-content button {
+  padding: 12px 30px;
+  background: linear-gradient(90deg, #FFD700, #FFA500);
+  border: none;
+  color: #1E3A8A;
+  font-weight: bold;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-content button:hover {
+  background: linear-gradient(90deg, #FFA500, #FF4500);
+  transform: scale(1.05);
+}
+
+/* --- Company Info --- */
+.company-info, .about-gypsum, .production, .recent-work, .services, .certificates-section, .contact-info, .quote-section {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.company-info h2, .about-gypsum h2, .production h2, .recent-work h2, .services h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #001f3f; /* Dark Navy Heading */
+}
+
+.company-info p, .about-gypsum p, .production p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-align: center;
+  color: #0f2137;
+}
+/* --- ABOUT --- */
+
+
+
+
+.about h2 {
+  font-size: 42px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #1E3A8A; /* Deep blue */
+  text-shadow:
+    2px 2px 0 #3B82F6,   /* light blue shadow */
+    4px 4px 0 #93C5FD,   /* brighter blue outer glow */
+    6px 6px 15px rgba(0, 0, 255, 0.3); /* soft blue blur for depth */
+  margin-bottom: 40px;
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+.about h2:hover {
+  transform: scale(1.05);
+  text-shadow:
+    3px 3px 0 #3B82F6,
+    6px 6px 0 #60A5FA,
+    8px 8px 20px rgba(0, 0, 255, 0.5);
+}
+
+
+.about {
+  padding: 100px 20px;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+  line-height: 1.6;
+  background: none;
+  position: relative;
+}
+
+/* Add a soft blue glowing line below heading */
+.about::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #2563EB, #3B82F6);
+  border-radius: 2px;
+}
+
+/* ✅ Updated "What is Gypsum?" Heading — Matches About Us Style */
+.about-gypsum h3 {
+  font-size: 38px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+  background: linear-gradient(90deg, #2563EB, #60A5FA); /* same as About Us */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    s
+}
+
+
+
+.about-desc {
+  font-size: 18px;
+  margin-bottom: 50px;
+  color: #0f2137;
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Cards Layout */
+.about-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Card Styling */
+.about-card {
+  background: linear-gradient(180deg, #ffffff, #f3f8ff);
+  border: 2px solid rgba(37, 99, 235, 0.2);
+  padding: 25px 20px;
+  width: 270px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(37, 99, 235, 0.15);
+  transition: all 0.4s ease;
+  cursor: default;
+}
+
+.about-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(37, 99, 235, 0.25);
+}
+
+/* Icons */
+.about-icon {
+  font-size: 42px;
+  margin-bottom: 15px;
+  background: linear-gradient(90deg, #2563EB, #60A5FA);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Headings inside cards */
+.about-card h4 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #1E3A8A;
+  text-shadow: 1px 1px 2px rgba(30, 58, 138, 0.2);
+}
+
+/* Description text inside cards */
+.about-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #374151;
+}
+
+
+
+
+
+/* --- GYPSUM INFO SECTION WITH IMAGE --- */
+.gypsum-info {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: 50px auto;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #fff8dc, #fef9e7);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  animation: fadeUp 1s ease;
+}
+
+.gypsum-container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.gypsum-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.gypsum-image img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.gypsum-image img:hover {
+  transform: scale(1.05);
+}
+
+.gypsum-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.gypsum-text h3 {
+  font-size: 36px;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #3B82F6, #9333EA);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-transform: uppercase;
+}
+
+.gypsum-text p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  color: #4b3b0b;
+}
+
+.gypsum-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 30px;
+}
+
+.gypsum-card {
+  background: white;
+  padding: 25px 20px;
+  width: 260px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: default;
+}
+
+.gypsum-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.gypsum-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+  background: linear-gradient(90deg, #3B82F6, #9333EA);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gypsum-card h4 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.gypsum-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #555;
+}
+
+/* --- Responsive --- */
+@media (max-width: 992px) {
+  .gypsum-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  .gypsum-cards {
+    justify-content: center;
+  }
+}
+
+.gypsum-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.gypsum-image {
+  flex: 1;
+  min-width: 300px;
+  max-width: 700px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.gypsum-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* ✅ Updated "What is Gypsum Plastering?" Heading — Matches About Us */
+.gypsum-text h3 {
+  font-size: 38px;
+  margin-bottom: 30px;
+  background: linear-gradient(90deg, #2563EB, #60A5FA); /* Blue gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(37, 99, 235, 0.3);
+  text-align: center;
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+.gypsum-text p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* EDGE-TO-EDGE IMAGE ON MOBILE */
+@media (max-width: 992px) {
+  .gypsum-section {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .gypsum-image {
+    width: 100vw; /* full width of viewport */
+    max-width: 100vw;
+    border-radius: 0; /* remove rounded edges */
+  }
+
+  .gypsum-text {
+    padding: 20px;
+    order: 1; /* text on top */
+    background: rgba(255, 255, 255, 0.9); /* optional: slight overlay for readability */
+  }
+}
+
+
+/* --- GYPSUM PROPERTIES SECTION --- */
+.gypsum-properties {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: #f8f9fa;
+}
+
+/* ✅ Updated Heading — same as About Us & Advantages */
+.gypsum-properties h3 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 60px;
+  background: linear-gradient(90deg, #2563eb, #60a5fa); /* blue gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 1px 1px 3px rgba(37, 99, 235, 0.2);
+  position: relative;
+}
+/* --- Property Boxes Layout --- */
+.properties-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 boxes in one row */
+  gap: 25px;
+  justify-content: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.property-box {
+  background-color: #1E3A8A; /* Blue background */
+  color: white; /* White text */
+  border-radius: 15px;
+  padding: 30px 25px;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.property-box h4 {
+  margin-bottom: 12px;
+  font-size: 20px;
+  font-weight: 600;
+  color: white; /* Ensure white heading text */
+}
+
+.property-box p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: white; /* Ensure white paragraph text */
+}
+
+.property-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+  background-color: #1E3A8A; /* Keep the same blue on hover */
+}
+
+/* --- Responsive (for smaller screens) --- */
+@media (max-width: 900px) {
+  .properties-list {
+    grid-template-columns: 1fr; /* Stack vertically on small screens */
+  }
+}
+
+
+/* --- Responsive (for smaller screens) --- */
+@media (max-width: 900px) {
+  .properties-list {
+    grid-template-columns: 1fr; /* Stack vertically on small screens */
+  }
+}
+
+
+/* --- Responsive --- */
+@media (max-width: 900px) {
+  .property-box {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+/* ============================
+   WHY CHOOSE GYPSUM PLASTERING
+   ============================ */
+
+.why-choose {
+  background: linear-gradient(135deg, #f0f9ff, #e0f2fe, #e0f7fa);
+  border-radius: 20px;
+  padding: 80px 30px;
+  max-width: 1000px;
+  margin: 100px auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  animation: fadeUp 1s ease;
+}
+
+.why-choose h3 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+  background: linear-gradient(90deg, #2563eb, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 1px 1px 3px rgba(37, 99, 235, 0.2);
+}
+
+/* List Styling */
+.why-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 800px;
+  text-align: left;
+}
+
+.why-list li {
+  background: #ffffff;
+  border-left: 5px solid #2563eb;
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin: 10px 0;
+  color: #1e293b;
+  font-size: 1.05rem;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.08);
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Add an emoji or icon effect */
+.why-list li::before {
+  content: "✔️";
+  font-size: 1.2rem;
+  color: #2563eb;
+}
+
+/* Hover Effect */
+.why-list li:hover {
+  transform: translateX(8px);
+  background: linear-gradient(90deg, #f0f9ff, #e0f2fe);
+  border-left-color: #60a5fa;
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .why-choose {
+    padding: 60px 20px;
+    margin: 60px 15px;
+  }
+
+  .why-choose h3 {
+    font-size: 1.8rem;
+  }
+
+  .why-list li {
+    font-size: 1rem;
+    padding: 12px 15px;
+  }
+}
+
+/* Animation (optional smooth fade-in) */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+/* --- PRODUCTION SECTION --- */
+.production {
+  padding: 100px 20px;
+  max-width: 1200px;
+  margin: auto;
+  text-align: left;
+  line-height: 1.6;
+}
+
+/* ✅ Updated Heading — Matches About Us */
+.production h3 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-bottom: 60px;
+  background: linear-gradient(90deg, #2563eb, #60a5fa); /* same gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 1px 1px 3px rgba(37, 99, 235, 0.2);
+  position: relative;
+}
+
+.production-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* Left text */
+.production-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* Paragraph */
+.production-desc {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #0f2137;
+}
+
+/* Flow chart list */
+.production-flow {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 40px;
+}
+
+.production-flow li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #1E3A8A;
+}
+
+.production-flow li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #3B82F6;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Bottom cards */
+.production-bottom-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.production-bottom-card {
+  background: linear-gradient(135deg, #1E3A8A, #3B82F6);
+  color: white;
+  flex: 1;
+  min-width: 250px;
+  padding: 25px 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.production-bottom-card h4 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.production-bottom-card p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Hover effect */
+.production-bottom-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.35);
+}
+
+/* Right image */
+.production-image {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+/* ✅ Enhanced image styling for smooth blend */
+.production-image img {
+  width: 100%;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transition: all 0.6s ease;
+  position: relative;
+  mask-image: linear-gradient(to right, rgba(0,0,0,1) 80%, rgba(0,0,0,0.3) 95%, rgba(0,0,0,0) 100%);
+  -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,1) 80%, rgba(0,0,0,0.3) 95%, rgba(0,0,0,0) 100%);
+  filter: brightness(1.05) saturate(1.2);
+}
+
+/* Subtle hover zoom for modern feel */
+.production-image img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.25);
+  filter: brightness(1.1) saturate(1.3);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .production-container {
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+
+  .production-bottom-cards {
+    flex-direction: column;
+  }
+
+  .production-image img {
+    max-width: 90%;
+  }
+
+  .production h3 {
+    font-size: 32px;
+  }
+}
+
+
+
+
+
+
+/* --- RECENT WORK SECTION HEADING (MATCHES ABOUT US) --- */
+.recent-work h2 {
+  font-size: 2.4rem; /* Same size as About Us */
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-bottom: 60px;
+  background: linear-gradient(90deg, #2563eb, #60a5fa); /* Blue gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 1px 1px 3px rgba(37, 99, 235, 0.2);
+  position: relative;
+}
+
+
+
+/* --- VIDEO GRID --- */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+
+
+/* --- GYPSUM ADVANTAGES SECTION --- */
+.gypsum-advantages {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+/* ✅ Heading — matches ABOUT US style */
+.gypsum-advantages h3 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 60px;
+  background: linear-gradient(90deg, #2563eb, #60a5fa); /* same gradient as About Us */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 1px 1px 3px rgba(37, 99, 235, 0.2);
+  position: relative;
+}
+
+
+/* --- Advantages Layout --- */
+.advantages-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  justify-items: center;
+}
+
+/* --- Advantage Box --- */
+.adv-box {
+  background: #ffffff;
+  border: 2px solid rgba(37, 99, 235, 0.15);
+  border-radius: 15px;
+  padding: 30px 25px;
+  box-shadow: 0 6px 15px rgba(37, 99, 235, 0.15);
+  transition: all 0.4s ease;
+  cursor: pointer;
+  max-width: 350px;
+}
+
+/* Icon and text styling */
+.adv-box .adv-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  background: linear-gradient(90deg, #2563eb, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.adv-box h4 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1E3A8A;
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 2px rgba(30, 58, 138, 0.15);
+}
+
+.adv-box p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #374151;
+}
+
+/* --- Hover Effect --- */
+.adv-box:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(37, 99, 235, 0.25);
+  background: linear-gradient(180deg, #ffffff, #f3f8ff);
+  border-color: rgba(37, 99, 235, 0.3);
+}
+
+/* --- Responsive --- */
+@media (max-width: 992px) {
+  .advantages-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .advantages-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* --- MODERN SERVICES --- */
+.features {
+  text-align: center;
+  padding: 80px 40px;
+  background: #fff;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #7b61ff;
+  margin-bottom: 50px;
+  letter-spacing: 1px;
+}
+
+.modern-services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.modern-card {
+  padding: 30px 25px;
+  border-radius: 18px;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.modern-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.25);
+}
+
+.modern-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.modern-card h4 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.modern-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* --- TESTIMONIALS SECTION --- */
+.testimonials {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #d1f7f0, #fef9e7);
+  text-align: center;
+}
+
+/* ✅ Same heading style as About Us */
+.testimonials h3 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 60px;
+  background: linear-gradient(90deg, #2563eb, #60a5fa); /* same blue gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 1px 1px 3px rgba(37, 99, 235, 0.2);
+  position: relative;
+}
+
+
+
+/* --- Testimonial Cards --- */
+.testimonial-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-items: center;
+  margin-top: 40px;
+}
+
+.testimonial-card {
+  background: white;
+  padding: 25px 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+  max-width: 350px;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.25);
+}
+
+.testimonial-card p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  color: #374151;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.testimonial-card h4 {
+  font-weight: 700;
+  color: #2563eb;
+  margin-bottom: 8px;
+}
+.testimonial-card span {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+/* --- Contact Form Box --- */
+.contact-section {
+  background: linear-gradient(135deg, #f0f9ff, #e0f7fa);
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.contact-box {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.contact-box:hover {
+  transform: translateY(-5px);
+}
+
+.contact-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+  transition: transform 0.5s ease;
+}
+
+.contact-box:hover .contact-icon {
+  transform: rotate(20deg);
+}
+
+.contact-box h3 {
+  font-size: 28px;
+  color: #1E3A8A;
+  margin: 0;
+}
+
+.contact-box p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input-group {
+  position: relative;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 12px 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  resize: none;
+  transition: border 0.3s;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #1E3A8A;
+}
+
+.input-group label {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #aaa;
+  font-size: 14px;
+  pointer-events: none;
+  transition: 0.3s all;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label,
+.input-group textarea:focus + label,
+.input-group textarea:not(:placeholder-shown) + label {
+  top: -10px;
+  font-size: 12px;
+  color: #1E3A8A;
+  background: white;
+  padding: 0 4px;
+}
+
+.contact-form button {
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #1E3A8A, #3B82F6);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: linear-gradient(90deg, #3B82F6, #9333EA);
+  transform: scale(1.05);
+}
+
+.contact-section {
+  background: linear-gradient(135deg, #f0f9ff, #e0f7fa);
+  padding: 100px 20px; /* increased padding */
+  display: flex;
+  justify-content: center;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-card {
+    padding: 30px 20px;
+  }
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  .contact-form-section {
+    padding: 50px 15px;
+    margin: 100px 10px 50px; /* adjust margins for smaller screens */
+  }
+  .modern-card,
+  .why-card,
+  .about-card {
+    width: 90%;
+  }
+  .about-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+
+/* --- QUOTE SECTION (LIGHT YELLOW THEME) --- */
+.quote-section {
+  background: #FFFFFF; /* very light yellow background */
+  color: #4b3b0b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+}
+
+.quote-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  background: linear-gradient(135deg, #3B82F6, #075985);
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  max-width: 1100px;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.quote-left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quote-left h3 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  color: #FFFFFF;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+}
+
+.quote-right {
+  flex: 1;
+  background: #FFFFFF;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: inset 0 0 10px rgba(255, 221, 87, 0.2);
+}
+
+.quote-right h4 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #075985;
+}
+
+.quote-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input-row {
+  display: flex;
+  gap: 15px;
+}
+
+.input-row input {
+  flex: 1;
+}
+
+.quote-form input,
+.quote-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #7DD3FC;
+  border-radius: 5px;
+  font-size: 15px;
+  outline: none;
+  background: #fff;
+  color: #4b3b0b;
+  transition: 0.3s;
+}
+
+.quote-form input:focus,
+.quote-form textarea:focus {
+  border-color: #7DD3FC;
+  box-shadow: 0 0 5px #075985;
+}
+
+.quote-form button {
+  background: #075985;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  align-self: flex-end;
+  transition: 0.3s ease-in-out;
+}
+
+.quote-form button:hover {
+  background: #7DD3FC;
+  transform: scale(1.05);
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .quote-box {
+    flex-direction: column;
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+
+  .quote-form button {
+    align-self: center;
+  }
+}
+ 
+
+/* --- Certificates Section --- */
+.certificates-section {
+  padding: 60px 20px;
+  text-align: center;
+
+}
+/* Floating WhatsApp Button */
+.whatsapp-help {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #fff;
+  color: #25D366;
+  border: 2px solid #25D366;
+  display: flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  font-weight: 500;
+  font-size: 14px;
+  z-index: 1000;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.whatsapp-help img {
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+}
+
+.whatsapp-help:hover {
+  background: #25D366;
+  color: #fff;
+  border-color: #25D366;
+}
+
+.whatsapp-help:hover img {
+  filter: brightness(0) invert(1);
+}
+
+
+
+/* --- FOOTER --- */
+.footer {
+  background: linear-gradient(135deg, #1E3A8A, #3B82F6);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.footer-contact p {
+  margin: 5px 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.footer .social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 20px 0;
+}
+
+.footer .social-icons a img {
+  width: 36px;
+  transition: transform 0.3s;
+}
+
+.footer .social-icons a img:hover {
+  transform: scale(1.2);
+}
+
+.footer p:last-child {
+  margin-top: 15px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.footer p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 5px 0;
+  color: #FFFF; /* optional color for visibility */
+}
+
+.footer-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .hero-content h2 {
+    font-size: 2rem;
+  }
+
+  .video-container video {
+    width: 100%;
+  }
+
+  .service-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .quote-section {
+    flex-direction: column;
+  }
+}
+
+/* Container styling */
+.why-choose {
+  background: #f9fafb;       /* Light modern gray */
+  padding: 50px 25px;
+  max-width: 900px;
+  margin: 50px auto;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Heading styling */
+.why-choose h3 {
+  font-size: 2rem;
+  color: #1e3a8a; /* Modern blue */
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* List styling */
+.why-choose ul {
+  list-style-type: disc;   /* Bullet points */
+  padding-left: 40px;
+}
+
+.why-choose li {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: #334155;          /* Dark gray-blue */
+  transition: transform 0.3s, color 0.3s;
+}
+
+/* Hover effect on bullets */
+.why-choose li:hover {
+  color: #1e40af;
+  transform: translateX(5px);
+
+  cursor: pointer;
+  
+  font-weight: 600;
+  
+}
+.why-choose li::marker {
+  color: #3b82f6;          /* Bright blue bullets */
+  font-size: 1.2rem;
+}
+.why-choose h3 {
+  font-size: 36px;
+  margin-bottom: 30px;
+  background: linear-gradient(90deg, #2563EB, #60A5FA);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(37, 99, 235, 0.3);
+}
+/* --- ANIMATIONS --- */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes slideIn {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes zoomIn {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+/* --- HERO SECTION --- */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+

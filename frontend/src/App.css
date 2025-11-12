@@ -1,0 +1,77 @@
+/* --- Global Styles --- */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  scroll-behavior: smooth;
+  background-color: #f5f7fa;
+  color: #0f2137; /* Dark Navy Text */
+}
+
+.App {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* --- Navbar --- */
+.navbar {
+  width: 100%;
+  background-color: #001f3f; /* Navy Blue */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.navbar .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #ffffff; /* White logo */
+}
+
+.navbar .menu a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar .menu a.active,
+.navbar .menu a:hover {
+  color: #00bfff; /* Sky Blue Hover */
+}
+
+/* --- Footer --- */
+.footer {
+  background-color: #001f3f; /* Navy Footer */
+  color: #ffffff;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.footer .social-icons {
+  margin-bottom: 15px;
+}
+
+.footer .social-icons a {
+  color: #00bfff; /* Sky Blue icons */
+  margin: 0 10px;
+  font-size: 1.2rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer .social-icons a:hover {
+  color: #ffffff;
+}
+

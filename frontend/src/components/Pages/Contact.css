@@ -1,0 +1,144 @@
+/* 💎 CONTACT US HEADING — MATCHES GALLERY STYLE */
+.contact-page h2 {
+  font-size: 2.4rem;                 /* same size */
+  font-weight: 800;                  /* bold */
+  text-transform: uppercase;         /* all caps */
+  letter-spacing: 1px;
+  margin-bottom: 60px;
+  background: linear-gradient(90deg, #2563eb, #60a5fa); /* blue gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 1px 1px 3px rgba(37, 99, 235, 0.2);      /* soft glow */
+  position: relative;
+  z-index: 2;
+}
+
+
+.contact-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.contact-page {
+  flex: 1;
+  padding: 50px;
+  text-align: center;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 400px;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+button {
+  padding: 10px;
+  background: #25D366;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #128C7E;
+}
+
+button[disabled] {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+
+/* --- Footer (same as Home) --- */
+.footer {
+  background: linear-gradient(135deg, #1E3A8A, #3B82F6);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.footer-contact p {
+  margin: 5px 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+.footer .social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 20px 0;
+}
+.footer .social-icons a img {
+  width: 36px;
+  transition: transform 0.3s;
+}
+.footer .social-icons a img:hover {
+  transform: scale(1.2);
+}
+.footer p:last-child {
+  margin-top: 15px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+.footer p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 5px 0;
+  color: #FFFF;
+}
+.footer-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.service-card p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+/* --- FOOTER --- */
+.footer {
+  background: linear-gradient(135deg, #1E3A8A, #3B82F6);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+.footer-contact p {
+  margin: 5px 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+.footer .social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 20px 0;
+}
+

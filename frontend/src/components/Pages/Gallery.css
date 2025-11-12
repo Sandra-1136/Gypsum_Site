@@ -1,0 +1,311 @@
+/* --- GALLERY PAGE --- */
+.gallery-page {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+}
+
+/* --- HEADING STYLE (Same as About Us) --- */
+.gallery-page h2,
+.recent-gallery h2 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 50px;
+  background: linear-gradient(90deg, #2563eb, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 1px 1px 3px rgba(37, 99, 235, 0.2);
+}
+
+/* --- GRID LAYOUT --- */
+.gallery-container,
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+  justify-items: center;
+}
+
+/* --- UNIFORM IMAGE AND VIDEO SIZE --- */
+.gallery-container img,
+.gallery-item video {
+  width: 100%;
+  height: 250px; /* ✅ Fixed height for uniform grid */
+  object-fit: cover; /* ✅ Crops edges nicely while keeping aspect */
+  border-radius: 15px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+/* Hover zoom effect */
+.gallery-container img:hover,
+.gallery-item video:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* --- POPUP MODAL (LIGHTBOX) --- */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Popup content container */
+.popup-content {
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+  animation: zoomIn 0.3s ease;
+}
+
+/* Popup image/video styling */
+.popup-content img,
+.popup-content video {
+  max-width: 100%;
+  max-height: 80vh;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(255, 255, 255, 0.15);
+  object-fit: contain; /* ✅ Keeps original proportions in popup */
+}
+
+/* Close button */
+.close-popup {
+  position: absolute;
+  top: -40px;
+  right: -10px;
+  background: #ffffff;
+  color: #2563eb;
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+  border-radius: 50%;
+  padding: 6px 12px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+}
+
+.close-popup:hover {
+  background: #2563eb;
+  color: white;
+  transform: scale(1.1);
+}
+
+/* --- ANIMATIONS --- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  .gallery-container img,
+  .gallery-item video {
+    height: 200px; /* Slightly smaller on mobile */
+  }
+}
+
+
+
+
+
+/* Footer */
+.footer {
+  background: linear-gradient(135deg, #1E3A8A, #3B82F6); /* navy-blue gradient */
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.footer-contact p {
+  margin: 5px 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.footer .social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 20px 0;
+}
+
+.footer .social-icons a img {
+  width: 36px;
+  transition: transform 0.3s;
+}
+
+.footer .social-icons a img:hover {
+  transform: scale(1.2);
+}
+
+.footer p:last-child {
+  margin-top: 15px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.footer p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 5px 0;
+}
+
+
+/* ================================
+   🏗️ RECENT PROJECTS GALLERY (RESPONSIVE)
+   ================================ */
+
+.recent-gallery {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #f0f9ff, #e0f2fe, #e0f7fa);
+  text-align: center;
+  position: relative;
+  animation: fadeUp 1s ease;
+}
+
+/* Heading */
+.recent-gallery h2 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 60px;
+  background: linear-gradient(90deg, #2563eb, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 1px 1px 3px rgba(37, 99, 235, 0.2);
+}
+
+/* Grid Layout — 3 per row (auto responsive) */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+  justify-items: center;
+}
+
+/* Gallery Box */
+.gallery-item {
+  position: relative;
+  width: 100%;
+  max-width: 350px;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+/* Video Style — fixed equal height */
+.gallery-item video {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+  border-radius: 15px;
+  transition: transform 0.4s ease;
+}
+
+/* Hover Effects */
+.gallery-item:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(37, 99, 235, 0.25);
+}
+
+.gallery-item:hover video {
+  transform: scale(1.05);
+}
+
+/* Optional play icon overlay */
+.video-item::after {
+  content: "▶";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3rem;
+  color: rgba(255, 255, 255, 0.7);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.video-item:hover::after {
+  opacity: 1;
+}
+
+/* ================================
+   📱 RESPONSIVE BREAKPOINTS
+   ================================ */
+
+/* Tablets — 2 videos per row */
+@media (max-width: 992px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .recent-gallery h2 {
+    font-size: 2rem;
+  }
+
+  .gallery-item video {
+    height: 220px;
+  }
+}
+
+/* Mobile — 1 video per row */
+@media (max-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item video {
+    height: 200px;
+  }
+}
+
+/* Animation */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,175 @@
+/* ================================
+   💬 BEAUTIFUL TESTIMONIALS PAGE STYLING
+   ================================ */
+
+/* General Wrapper */
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f9ff, #e0f2fe, #e0f7fa);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Page Content */
+.page-content {
+  flex: 1;
+  padding: 100px 20px 60px;
+  text-align: center;
+  animation: fadeUp 1s ease;
+}
+
+/* Section Heading */
+.testimonials-page h2 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 70px;
+  background: linear-gradient(90deg, #2563eb, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 2px 2px 6px rgba(37, 99, 235, 0.25);
+}
+
+/* Testimonials Container */
+.testimonials-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  justify-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Testimonial Card */
+.testimonial-card {
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  padding: 30px 25px;
+  max-width: 350px;
+  transition: all 0.4s ease;
+  cursor: default;
+  position: relative;
+  overflow: hidden;
+  border-top: 5px solid #2563eb;
+}
+
+/* Animated Gradient Border Hover */
+.testimonial-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(37,99,235,0.1), rgba(147,51,234,0.1));
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.testimonial-card:hover::before {
+  opacity: 1;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 15px 35px rgba(37, 99, 235, 0.25);
+}
+
+/* Feedback Text */
+.testimonial-card p {
+  font-size: 1rem;
+  color: #334155;
+  line-height: 1.6;
+  font-style: italic;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Name */
+.testimonial-card h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin: 0;
+  background: linear-gradient(90deg, #2563eb, #9333ea);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  position: relative;
+  z-index: 2;
+}
+
+/* Quotation Mark Style */
+.testimonial-card p::before {
+  content: "❝";
+  font-size: 2rem;
+  color: #3b82f6;
+  position: absolute;
+  left: -10px;
+  top: -10px;
+  opacity: 0.2;
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.footer p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 5px 0;
+}
+
+.footer .social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 20px 0;
+}
+
+.footer .social-icons a img {
+  width: 36px;
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.footer .social-icons a img:hover {
+  transform: scale(1.2);
+  filter: brightness(1.4);
+}
+
+/* ================================
+   ✨ ANIMATIONS
+   ================================ */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .testimonials-page h2 {
+    font-size: 2rem;
+  }
+
+  .testimonial-card {
+    padding: 25px 20px;
+  }
+}

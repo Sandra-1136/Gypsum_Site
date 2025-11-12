@@ -1,0 +1,162 @@
+/* ================================
+   ✨ GYPSUMWORKS SERVICES PAGE STYLING
+   ================================ */
+
+.page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f9ff, #e0f2fe, #e0f7fa);
+  font-family: "Poppins", sans-serif;
+}
+
+.features {
+  text-align: center;
+  padding: 100px 40px;
+}
+
+/* Section Heading */
+.section-title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #2563eb, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 2px 2px 6px rgba(37, 99, 235, 0.25);
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: #333; /* slightly darker for contrast */
+  max-width: 800px;
+  margin: 0 auto 70px;
+  line-height: 1.7;
+}
+
+
+/* Grid Layout */
+.modern-services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  justify-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Service Card */
+.modern-card {
+  border-radius: 18px;
+  color: #111; /* black text for all content */
+  padding: 40px 25px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: all 0.4s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  background: #fff; /* fallback for transparent gradients */
+}
+
+.modern-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Icon */
+.modern-icon {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  color: #111; /* black icon text */
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Service Title */
+.modern-card h4 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #111; /* black title */
+}
+
+/* Description */
+.modern-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #333; /* deep gray for body text */
+  font-weight: 500;
+}
+
+/* Explore Button - Modern Blue Theme */
+.service-btn {
+  margin-top: 20px;
+  background: linear-gradient(90deg, #1e3a8a, #3b82f6); /* deep to bright blue */
+  border: none;
+  color: #ffffff; /* white text */
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 12px rgba(30, 58, 138, 0.3);
+  letter-spacing: 0.5px;
+}
+
+/* Hover Effect */
+.service-btn:hover {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa); /* lighter blue on hover */
+  color: #fff;
+  box-shadow: 0 0 15px #FFD700, 0 0 25px rgba(255, 215, 0, 0.6); /* gold glow */
+  transform: scale(1.08);
+}
+
+
+
+/* Footer */
+.footer {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.footer p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 5px 0;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 20px 0;
+}
+
+.social-icons a img {
+  width: 36px;
+  transition: transform 0.3s;
+}
+
+.social-icons a img:hover {
+  transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2rem;
+  }
+  .section-subtitle {
+    font-size: 1rem;
+  }
+}

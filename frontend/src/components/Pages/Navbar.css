@@ -1,0 +1,124 @@
+/* Navbar basic layout */
+.gw-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #2b6cb0; /* blue similar to screenshot */
+  color: #fff;
+  z-index: 999;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.gw-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+}
+
+/* Logo */
+.gw-logo {
+  font-weight: 700;
+  font-size: 1.35rem;
+  cursor: pointer;
+}
+
+/* Nav area */
+.gw-nav {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+/* Links */
+.gw-link {
+  color: #dbeafe;
+  text-decoration: none;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+.gw-link:hover {
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+}
+
+/* Dropdown wrapper */
+.gw-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Button that shows label + chevron */
+.gw-dropdown-btn {
+  background: transparent;
+  border: none;
+  color: #dbeafe;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+.gw-dropdown-btn:hover {
+  background: rgba(255,255,255,0.06);
+}
+
+/* Chevron rotation */
+.gw-chevron {
+  transition: transform 180ms ease;
+  display: inline-block;
+}
+.gw-chevron.rotate {
+  transform: rotate(180deg);
+}
+
+/* Dropdown menu */
+.gw-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 180px;
+  background: #ffffff;
+  color: #0f172a;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(15,23,42,0.15);
+  overflow: hidden;
+  padding: 6px 0;
+  z-index: 9999;
+}
+
+/* Dropdown items */
+.gw-dropdown-menu li {
+  list-style: none;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+.gw-dropdown-menu li:hover {
+  background: #f1f5f9;
+}
+
+/* Contact link special */
+.gw-contact {
+  background: #ffd166;
+  color: #09203f;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* Make space for fixed navbar for the page content */
+body {
+  /* NOTE: if your site already sets body padding-top elsewhere, don't duplicate */
+  padding-top: 68px; /* approx height of navbar */
+}
+
